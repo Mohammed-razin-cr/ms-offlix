@@ -1,0 +1,94 @@
+"use client";
+
+/*!
+ * MR Office - https://mroffice.ai
+ * Copyright (C) 2026 MRNote. SPDX-License-Identifier: AGPL-3.0-only
+ * Licensed under the GNU AGPL v3 with the additional terms in NOTICE.md.
+ */
+import { createContext } from "react";
+
+export interface PageContentVersion {
+  pageId: string;
+  contentVersion: number;
+  /** Consume a catalogue update in this mounted editor, retaining history.
+   * Ownership of a refresh is not a saved acknowledgement. */
+  refresh?: (minimumVersion: number) => void;
+  
+
+
+
+
+
+
+
+
+
+  floorVersion?: number;
+  
+
+
+
+
+
+
+
+
+
+
+
+  provisional?: boolean;
+}
+
+export type PageContentVersionReader = () => PageContentVersion | null;
+
+/** Per-window readers, never a global per-page watermark: another view may
+ * still be showing an older version of the very same page. */
+export const PageContentVersionContext = createContext<
+  ((reader: PageContentVersionReader) => () => void) | null
+>(null);
+
+/** The readers' answers that decide for the page: a provisional one only
+ * while no other answers for it. */
+function decidingAnswers(current: readonly (PageContentVersion | null)[], pageId: string) {
+  const editorAnswers = current.some((value) => value?.pageId === pageId && value.provisional !== true);
+  return editorAnswers ? current.filter((value) => value?.provisional !== true) : current;
+}
+
+export function refreshMountedPageContent(
+  readers: ReadonlySet<PageContentVersionReader>, pageId: string, version: unknown,
+): boolean {
+  if (typeof version !== "number" || !Number.isSafeInteger(version) || version < 1 || !readers.size) return false;
+  const current = decidingAnswers([...readers].map(read => read()), pageId);
+  if (current.some(value => !value || value.pageId !== pageId || !value.refresh)) return false;
+  for (const value of current) value!.refresh!(version);
+  return true;
+}
+
+export function hasObservedPageContentVersion(
+  readers: ReadonlySet<PageContentVersionReader>,
+  pageId: string,
+  incomingVersion: unknown,
+): boolean {
+  if (
+    typeof incomingVersion !== "number" ||
+    !Number.isSafeInteger(incomingVersion) ||
+    incomingVersion < 1 ||
+    readers.size === 0
+  )
+    return false;
+  const current = [...readers].map((read) => read());
+  if (current.some((value) =>
+    value?.pageId === pageId &&
+    Number.isSafeInteger(value.floorVersion) &&
+    (value.floorVersion as number) >= incomingVersion)) return true;
+  for (const value of decidingAnswers(current, pageId)) {
+    if (
+      !value ||
+      value.pageId !== pageId ||
+      !Number.isSafeInteger(value.contentVersion) ||
+      value.contentVersion < incomingVersion
+    )
+      return false;
+  }
+  return true;
+}

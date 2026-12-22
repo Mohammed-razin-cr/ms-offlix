@@ -1,0 +1,890 @@
+[
+ {
+  "id": "pdf-hand-tool-toggle",
+  "labelKey": "pdfViewer.handTool",
+  "tab": "home"
+ },
+ {
+  "id": "pdf-select-tool",
+  "labelKey": "toolbar.select",
+  "tab": "home"
+ },
+ {
+  "id": "pdf-convert-to-editable",
+  "labelKey": "references.createEditable",
+  "tab": "home",
+  "group": "pdf-home-file-tools"
+ },
+ {
+  "id": "pdf-home-convert-menu",
+  "labelKey": "pdf.viewer.homeRibbon.convertGroup",
+  "tab": "home",
+  "group": "pdf-home-file-tools"
+ },
+ {
+  "id": "pdf-convert-to-image",
+  "labelKey": "pdfViewer.exportImage",
+  "tab": "home",
+  "group": "pdf-home-file-tools"
+ },
+ {
+  "id": "pdf-home-split-merge",
+  "labelKey": "pdfViewer.splitFile",
+  "tab": "home",
+  "group": "pdf-home-file-tools"
+ },
+ {
+  "id": "pdf-home-split-merge-menu",
+  "labelKey": "pdf.viewer.homeRibbon.splitMergeGroup",
+  "tab": "home",
+  "group": "pdf-home-file-tools"
+ },
+ {
+  "id": "pdf-presentation-toggle",
+  "labelKey": "pdfViewer.presentationMode",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-actual-size",
+  "labelKey": "pdfViewer.actualSize",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-fit-page",
+  "labelKey": "pdfViewer.fitPage",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-fit-width",
+  "labelKey": "pdfViewer.fitWidth",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-rotate-left",
+  "labelKey": "pdfPageOps.rotateCcw",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-rotate-right",
+  "labelKey": "pdfPageOps.rotate",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-rotate-all-cw",
+  "labelKey": "pdfViewer.rotateAllCw",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-page-first",
+  "labelKey": "pdf.viewer.firstPage",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-page-previous",
+  "labelKey": "pdfViewer.prev",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-page-next",
+  "labelKey": "pdfViewer.next",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-page-last",
+  "labelKey": "pdf.viewer.lastPage",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-single-page",
+  "labelKey": "pdfViewer.viewModeSingle",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-double-page",
+  "labelKey": "pdfViewer.viewModeSpread",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-continuous-reading",
+  "labelKey": "pdfViewer.viewModeContinuous",
+  "tab": "home",
+  "group": "pdf-home-reader-tools"
+ },
+ {
+  "id": "pdf-home-edit-content",
+  "labelKey": "pdf.editContent",
+  "tab": "home",
+  "group": "pdf-home-content-tools"
+ },
+ {
+  "id": "pdf-home-full-translation",
+  "labelKey": "pdf.viewer.homeRibbon.fullTranslation",
+  "tab": "home",
+  "group": "pdf-home-content-tools"
+ },
+ {
+  "id": "pdf-home-selection-translation",
+  "labelKey": "pdf.viewer.homeRibbon.selectionTranslation",
+  "tab": "home",
+  "group": "pdf-home-content-tools"
+ },
+ {
+  "id": "pdf-snapshot-mode-toggle",
+  "labelKey": "pdfViewer.snapshotTool",
+  "tab": "home",
+  "group": "pdf-home-content-tools"
+ },
+ {
+  "id": "pdf-compress",
+  "labelKey": "pdfViewer.compress",
+  "tab": "home",
+  "group": "pdf-home-content-tools"
+ },
+ {
+  "id": "pdf-home-document-encrypt",
+  "labelKey": "pdf.viewer.homeRibbon.documentEncrypt",
+  "tab": "home",
+  "group": "pdf-home-encryption-tools"
+ },
+ {
+  "id": "pdf-home-verify-signatures",
+  "labelKey": "pdf.viewer.verifySignatures",
+  "tab": "home",
+  "group": "pdf-home-encryption-tools"
+ },
+ {
+  "id": "pdf-read-mode-toggle",
+  "labelKey": "pdfViewer.readMode.normal",
+  "tab": "home",
+  "group": "pdf-home-view-utilities"
+ },
+ {
+  "id": "pdf-line-numbers-toggle",
+  "labelKey": "toolbar.lineNumbersEnable",
+  "tab": "home",
+  "group": "pdf-home-view-utilities"
+ },
+ {
+  "id": "pdf-compare-open",
+  "labelKey": "pdfViewer.compareSideBySide",
+  "tab": "home",
+  "group": "pdf-home-workspace-actions"
+ },
+ {
+  "id": "pdf-convert-to-image-only",
+  "labelKey": "pdfHome.convertMenu.imageOnlyTitle",
+  "tab": "home",
+  "group": "pdf-home-file-tools",
+  "menu": "pdf-home-convert-menu"
+ },
+ {
+  "id": "pdf-convert-to-text",
+  "labelKey": "toolbar.exportFormat.text",
+  "tab": "home",
+  "group": "pdf-home-file-tools",
+  "menu": "pdf-home-convert-menu"
+ },
+ {
+  "id": "pdf-convert-to-cad",
+  "labelKey": "pdfHome.convertMenu.cadTitle",
+  "tab": "home",
+  "group": "pdf-home-file-tools",
+  "menu": "pdf-home-convert-menu"
+ },
+ {
+  "id": "pdf-home-merge-menu-item",
+  "labelKey": "pdfViewer.mergeFiles",
+  "tab": "home",
+  "group": "pdf-home-file-tools",
+  "menu": "pdf-home-split-merge-menu"
+ },
+ {
+  "id": "pdf-home-layout-menu-reflow",
+  "labelKey": "pdf.reflow.title",
+  "tab": "home",
+  "group": "pdf-home-reader-tools",
+  "menu": "pdf-home-double-page-menu"
+ },
+ {
+  "id": "pdf-home-screenshot-rect",
+  "labelKey": "pdfViewer.snapshotRect",
+  "tab": "home",
+  "group": "pdf-home-content-tools",
+  "menu": "pdf-home-screenshot-menu"
+ },
+ {
+  "id": "pdf-home-screenshot-ellipse",
+  "labelKey": "pdfViewer.snapshotEllipse",
+  "tab": "home",
+  "group": "pdf-home-content-tools",
+  "menu": "pdf-home-screenshot-menu"
+ },
+ {
+  "id": "pdf-home-screenshot-rounded",
+  "labelKey": "pdfViewer.snapshotRounded",
+  "tab": "home",
+  "group": "pdf-home-content-tools",
+  "menu": "pdf-home-screenshot-menu"
+ },
+ {
+  "id": "pdf-home-screenshot-freeform",
+  "labelKey": "pdfViewer.snapshotFreeform",
+  "tab": "home",
+  "group": "pdf-home-content-tools",
+  "menu": "pdf-home-screenshot-menu"
+ },
+ {
+  "id": "pdf-home-screenshot-screen",
+  "labelKey": "pdfViewer.screenSnapshot",
+  "tab": "home",
+  "group": "pdf-home-content-tools",
+  "menu": "pdf-home-screenshot-menu"
+ },
+ {
+  "id": "pdf-home-screenshot-latex",
+  "labelKey": "pdf.snapshot.latexAction",
+  "tab": "home",
+  "group": "pdf-home-content-tools",
+  "menu": "pdf-home-screenshot-menu"
+ },
+ {
+  "id": "pdf-reader-draw-lasso",
+  "labelKey": "toolbar.drawLasso",
+  "tab": "draw",
+  "group": "pdf-reader-draw-tools-group"
+ },
+ {
+  "id": "pdf-reader-draw-toggle",
+  "labelKey": "toolbar.drawMode",
+  "tab": "draw",
+  "group": "pdf-reader-draw-tools-group"
+ },
+ {
+  "id": "pdf-reader-draw-eraser",
+  "labelKey": "toolbar.drawEraser",
+  "tab": "draw",
+  "group": "pdf-reader-draw-tools-group"
+ },
+ {
+  "id": "pdf-reader-draw-eraser-menu",
+  "labelKey": "toolbar.drawEraserKinds",
+  "tab": "draw",
+  "group": "pdf-reader-draw-tools-group"
+ },
+ {
+  "id": "pdf-reader-draw-pen-pen-red",
+  "labelKey": "toolbar.drawTool_pen",
+  "tab": "draw",
+  "group": "pdf-reader-draw-pens-group"
+ },
+ {
+  "id": "pdf-reader-draw-pen-highlighter-yellow",
+  "labelKey": "toolbar.drawTool_highlighter",
+  "tab": "draw",
+  "group": "pdf-reader-draw-pens-group"
+ },
+ {
+  "id": "pdf-reader-draw-add-pen",
+  "labelKey": "toolbar.drawAddPen",
+  "tab": "draw",
+  "group": "pdf-reader-draw-pens-group"
+ },
+ {
+  "id": "pdf-reader-draw-undo",
+  "labelKey": "pdf.drawUndo",
+  "tab": "draw",
+  "group": "pdf-reader-draw-pens-group"
+ },
+ {
+  "id": "pdf-reader-draw-ruler",
+  "labelKey": "toolbar.ruler",
+  "tab": "draw",
+  "group": "pdf-reader-draw-stencils-group"
+ },
+ {
+  "id": "pdf-reader-draw-trackpad",
+  "labelKey": "toolbar.drawTrackpad",
+  "tab": "draw"
+ },
+ {
+  "id": "pdf-rail-print",
+  "labelKey": "pdfViewer.print",
+  "tab": null
+ },
+ {
+  "id": "pdf-rail-download",
+  "labelKey": "references.download",
+  "tab": null
+ },
+ {
+  "id": "office-rail-touch-mode",
+  "labelKey": "pages.touchMode",
+  "tab": null
+ },
+ {
+  "id": "pdf-action-comments",
+  "labelKey": "pdfViewer.annotationsPanel",
+  "tab": null
+ },
+ {
+  "id": "pdf-insert-page-menu",
+  "labelKey": "pdf.viewer.pages",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group"
+ },
+ {
+  "id": "pdf-stamp-toggle",
+  "labelKey": "pdfStamp.watermarkText",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group"
+ },
+ {
+  "id": "pdf-insert-page-number",
+  "labelKey": "pdfStamp.modePageNumber",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group"
+ },
+ {
+  "id": "pdf-insert-header-footer",
+  "labelKey": "pdfStamp.modeCustomText",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group"
+ },
+ {
+  "id": "pdf-page-import-pages",
+  "labelKey": "pdfPage.importPage",
+  "tab": "page",
+  "group": "pdf-page-structure-group"
+ },
+ {
+  "id": "pdf-page-extract-current",
+  "labelKey": "pdf.viewer.extractPage",
+  "tab": "page",
+  "group": "pdf-page-structure-group"
+ },
+ {
+  "id": "pdf-page-replace",
+  "labelKey": "pdf.viewer.replacePage",
+  "tab": "page",
+  "group": "pdf-page-structure-group"
+ },
+ {
+  "id": "pdf-page-size",
+  "labelKey": "toolbar.pageSize",
+  "tab": "page",
+  "group": "pdf-page-structure-group"
+ },
+ {
+  "id": "pdf-page-merge-document",
+  "labelKey": "pdfPage.mergeDocument",
+  "tab": "page",
+  "group": "pdf-page-files-group"
+ },
+ {
+  "id": "pdf-page-split-document",
+  "labelKey": "pdfPage.splitDocument",
+  "tab": "page",
+  "group": "pdf-page-files-group"
+ },
+ {
+  "id": "pdf-insert-image",
+  "labelKey": "pdf.insertImage",
+  "tab": "insert",
+  "group": "pdf-insert-content-group"
+ },
+ {
+  "id": "pdf-insert-signature",
+  "labelKey": "pdfSign.modeToggle",
+  "tab": "insert",
+  "group": "pdf-insert-content-group"
+ },
+ {
+  "id": "pdf-insert-stamp",
+  "labelKey": "pdfStampTool.modeToggle",
+  "tab": "insert",
+  "group": "pdf-insert-content-group"
+ },
+ {
+  "id": "pdf-insert-draw",
+  "labelKey": "pdfInk.modeToggle",
+  "tab": "insert",
+  "group": "pdf-insert-comments-group"
+ },
+ {
+  "id": "pdf-insert-more-comments",
+  "labelKey": "pdf.viewer.moreComments",
+  "tab": "insert",
+  "group": "pdf-insert-comments-group"
+ },
+ {
+  "id": "pdf-edit-insert-text",
+  "labelKey": "pdf.editInsertText",
+  "tab": "edit",
+  "group": "pdf-edit-content-group"
+ },
+ {
+  "id": "pdf-edit-scan-edit",
+  "labelKey": "pdf.edit.scanEdit",
+  "tab": "edit",
+  "group": "pdf-edit-content-group"
+ },
+ {
+  "id": "pdf-edit-erase",
+  "labelKey": "pdf.erase.tooltip",
+  "tab": "edit",
+  "group": "pdf-edit-content-group"
+ },
+ {
+  "id": "pdf-edit-erase-menu",
+  "labelKey": "pdf.erase.menu",
+  "tab": "edit",
+  "group": "pdf-edit-content-group"
+ },
+ {
+  "id": "pdf-edit-shapes",
+  "labelKey": "toolbar.shape",
+  "tab": "edit",
+  "group": "pdf-edit-content-group"
+ },
+ {
+  "id": "pdf-edit-links",
+  "labelKey": "pdfViewer.addLink",
+  "tab": "edit",
+  "group": "pdf-edit-content-group"
+ },
+ {
+  "id": "pdf-edit-crop-page",
+  "labelKey": "pdf.crop.button",
+  "tab": "edit",
+  "group": "pdf-edit-page-group"
+ },
+ {
+  "id": "pdf-edit-split-page",
+  "labelKey": "pdf.splitPage.button",
+  "tab": "edit",
+  "group": "pdf-edit-page-group"
+ },
+ {
+  "id": "pdf-edit-watermark",
+  "labelKey": "toolbar.watermark",
+  "tab": "edit",
+  "group": "pdf-edit-page-group"
+ },
+ {
+  "id": "pdf-edit-merge-document",
+  "labelKey": "pdf.editMergeDocument",
+  "tab": "edit",
+  "group": "pdf-edit-document-group"
+ },
+ {
+  "id": "pdf-edit-split-document",
+  "labelKey": "pdf.editSplitDocument",
+  "tab": "edit",
+  "group": "pdf-edit-document-group"
+ },
+ {
+  "id": "pdf-comment-highlight",
+  "labelKey": "pdfSelection.highlight",
+  "tab": "annotate",
+  "group": "pdf-comment-primary-group"
+ },
+ {
+  "id": "pdf-comment-area-highlight",
+  "labelKey": "pdfShape.areaHighlight",
+  "tab": "annotate",
+  "group": "pdf-comment-primary-group"
+ },
+ {
+  "id": "pdf-comment-text-comment",
+  "labelKey": "pdfComment.textComment",
+  "tab": "annotate",
+  "group": "pdf-comment-primary-group"
+ },
+ {
+  "id": "pdf-comment-shape",
+  "labelKey": "pdfShape.modeToggle",
+  "tab": "annotate",
+  "group": "pdf-comment-primary-group"
+ },
+ {
+  "id": "pdf-comment-note",
+  "labelKey": "pdfNote.modeToggle",
+  "tab": "annotate",
+  "group": "pdf-comment-primary-group"
+ },
+ {
+  "id": "pdf-comment-underline",
+  "labelKey": "pdfSelection.underline",
+  "tab": "annotate",
+  "group": "pdf-comment-markup-group"
+ },
+ {
+  "id": "pdf-comment-strikeout",
+  "labelKey": "pdfSelection.strikethrough",
+  "tab": "annotate",
+  "group": "pdf-comment-markup-group"
+ },
+ {
+  "id": "pdf-comment-replace-mark",
+  "labelKey": "pdfComment.replaceMark",
+  "tab": "annotate",
+  "group": "pdf-comment-markup-group"
+ },
+ {
+  "id": "pdf-comment-insert-caret",
+  "labelKey": "pdfComment.insertCaret",
+  "tab": "annotate",
+  "group": "pdf-comment-markup-group"
+ },
+ {
+  "id": "pdf-comment-measure",
+  "labelKey": "pdfViewer.measureTool",
+  "tab": "annotate"
+ },
+ {
+  "id": "pdf-comment-mode",
+  "labelKey": "pdfComment.commentMode",
+  "tab": "annotate",
+  "group": "pdf-comment-management-group"
+ },
+ {
+  "id": "pdf-comment-hide",
+  "labelKey": "pdfComment.hideComments",
+  "tab": "annotate",
+  "group": "pdf-comment-management-group"
+ },
+ {
+  "id": "pdf-comment-manage",
+  "labelKey": "pdfComment.manageComments",
+  "tab": "annotate",
+  "group": "pdf-comment-management-group"
+ },
+ {
+  "id": "pdf-comment-read-aloud",
+  "labelKey": "pdfViewer.readAloud",
+  "tab": "annotate"
+ },
+ {
+  "id": "pdf-redact-mode-toggle",
+  "labelKey": "pdfRedact.modeToggle",
+  "tab": "annotate",
+  "group": "pdf-comment-redaction-group"
+ },
+ {
+  "id": "pdf-redact-search",
+  "labelKey": "pdfViewer.findBarLabel",
+  "tab": "annotate",
+  "group": "pdf-comment-redaction-group"
+ },
+ {
+  "id": "pdf-redact-pages",
+  "labelKey": "pdfRedact.pages",
+  "tab": "annotate",
+  "group": "pdf-comment-redaction-group"
+ },
+ {
+  "id": "pdf-comment-squiggly-overflow-item",
+  "labelKey": "pdfSelection.squiggly",
+  "tab": "annotate",
+  "group": "pdf-comment-extra-tools-group"
+ },
+ {
+  "id": "pdf-comment-attach-file-overflow-item",
+  "labelKey": "pdfViewer.attachFile",
+  "tab": "annotate",
+  "group": "pdf-comment-extra-tools-group"
+ },
+ {
+  "id": "pdf-export-xfdf-overflow-item",
+  "labelKey": "pdfViewer.exportXfdf",
+  "tab": "annotate",
+  "group": "pdf-comment-extra-tools-group"
+ },
+ {
+  "id": "pdf-import-xfdf-overflow-item",
+  "labelKey": "pdfViewer.importXfdf",
+  "tab": "annotate",
+  "group": "pdf-comment-extra-tools-group"
+ },
+ {
+  "id": "pdf-comment-read-aloud-settings-overflow-item",
+  "labelKey": "pdf.viewer.readAloudSettings",
+  "tab": "annotate",
+  "group": "pdf-comment-extra-tools-group"
+ },
+ {
+  "id": "pdf-featured-to-txt",
+  "labelKey": "pdfFeatured.toTxt",
+  "tab": "tools",
+  "group": "pdf-featured-convert-group"
+ },
+ {
+  "id": "pdf-featured-to-cad",
+  "labelKey": "pdfFeatured.toCad",
+  "tab": "tools",
+  "group": "pdf-featured-convert-group"
+ },
+ {
+  "id": "pdf-featured-image-only",
+  "labelKey": "pdfFeatured.imageOnlyPdf",
+  "tab": "tools",
+  "group": "pdf-featured-convert-group"
+ },
+ {
+  "id": "pdf-featured-export-images",
+  "labelKey": "pdfFeatured.exportImages",
+  "tab": "tools",
+  "group": "pdf-featured-convert-group"
+ },
+ {
+  "id": "pdf-featured-images-to-pdf",
+  "labelKey": "pages.createPdfFromImages",
+  "tab": "tools",
+  "group": "pdf-featured-convert-group"
+ },
+ {
+  "id": "pdf-featured-split-file",
+  "labelKey": "pdfFeatured.splitFile",
+  "tab": "tools",
+  "group": "pdf-featured-convert-group"
+ },
+ {
+  "id": "pdf-featured-merge",
+  "labelKey": "pdfFeatured.mergeFile",
+  "tab": "tools",
+  "group": "pdf-featured-convert-group"
+ },
+ {
+  "id": "pdf-featured-extract-text",
+  "labelKey": "pdfFeatured.extractText",
+  "tab": "tools",
+  "group": "pdf-featured-extract-group"
+ },
+ {
+  "id": "pdf-featured-recognize-text",
+  "labelKey": "pdfFeatured.recognizeText",
+  "tab": "tools",
+  "group": "pdf-featured-extract-group"
+ },
+ {
+  "id": "pdf-featured-extract-images",
+  "labelKey": "pdfFeatured.extractImages",
+  "tab": "tools",
+  "group": "pdf-featured-extract-group"
+ },
+ {
+  "id": "pdf-featured-screenshot-text",
+  "labelKey": "pdfFeatured.screenshotText",
+  "tab": "tools",
+  "group": "pdf-featured-extract-group"
+ },
+ {
+  "id": "pdf-featured-full-translation",
+  "labelKey": "pdfFeatured.fullTranslation",
+  "tab": "tools",
+  "group": "pdf-featured-service-group"
+ },
+ {
+  "id": "pdf-featured-screen-recording",
+  "labelKey": "pdfFeatured.screenRecord",
+  "tab": "tools",
+  "group": "pdf-featured-service-group"
+ },
+ {
+  "id": "pdf-featured-fill-form-overflow-item",
+  "labelKey": "pdfForm.modeToggle",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-add-form-field-overflow-item",
+  "labelKey": "pdf.viewer.addFormField",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-add-form-action-overflow-item",
+  "labelKey": "pdf.viewer.addActionButton",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-edit-form-field-overflow-item",
+  "labelKey": "pdf.viewer.editFieldProperties",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-delete-form-field-overflow-item",
+  "labelKey": "pdf.viewer.deleteFormField",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-detect-fields-overflow-item",
+  "labelKey": "pdfViewer.detectFields",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-export-form-data-overflow-item",
+  "labelKey": "pdfViewer.exportFormData",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-import-form-data-overflow-item",
+  "labelKey": "pdfViewer.importFormData",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-reset-form-overflow-item",
+  "labelKey": "pdfViewer.resetForm",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-properties-overflow-item",
+  "labelKey": "pdfViewer.properties",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-deskew-overflow-item",
+  "labelKey": "pdfViewer.deskew",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-featured-more-tools-overflow-item",
+  "labelKey": "pdfFeatured.moreTools",
+  "tab": "tools",
+  "group": "pdf-featured-global-tools-group"
+ },
+ {
+  "id": "pdf-insert-watermark-configure",
+  "labelKey": "pdf.viewer.addEditWatermark",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group",
+  "menu": "pdf-stamp-toggle"
+ },
+ {
+  "id": "pdf-insert-watermark-remove",
+  "labelKey": "pdf.viewer.removeWatermark",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group",
+  "menu": "pdf-stamp-toggle"
+ },
+ {
+  "id": "pdf-insert-page-number-configure",
+  "labelKey": "pdf.decoration.titlePageNumber",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group",
+  "menu": "pdf-insert-page-number"
+ },
+ {
+  "id": "pdf-insert-page-number-remove",
+  "labelKey": "pdf.viewer.removePageNumber",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group",
+  "menu": "pdf-insert-page-number"
+ },
+ {
+  "id": "pdf-insert-header-footer-configure",
+  "labelKey": "pdf.viewer.addEditHeaderFooter",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group",
+  "menu": "pdf-insert-header-footer"
+ },
+ {
+  "id": "pdf-insert-header-footer-remove",
+  "labelKey": "pdf.viewer.removeHeaderFooter",
+  "tab": "insert",
+  "group": "pdf-insert-page-decoration-group",
+  "menu": "pdf-insert-header-footer"
+ },
+ {
+  "id": "pdf-page-split-go",
+  "labelKey": "pdfViewer.splitDownload",
+  "tab": "page",
+  "group": "pdf-page-files-group",
+  "menu": "pdf-page-split-document"
+ },
+ {
+  "id": "pdf-edit-shapes-line",
+  "labelKey": "pdfShape.kindLine",
+  "tab": "edit",
+  "group": "pdf-edit-content-group",
+  "menu": "pdf-edit-shapes-menu"
+ },
+ {
+  "id": "pdf-edit-shapes-arrow",
+  "labelKey": "pdfShape.kindArrow",
+  "tab": "edit",
+  "group": "pdf-edit-content-group",
+  "menu": "pdf-edit-shapes-menu"
+ },
+ {
+  "id": "pdf-edit-shapes-rect",
+  "labelKey": "pdfShape.kindRect",
+  "tab": "edit",
+  "group": "pdf-edit-content-group",
+  "menu": "pdf-edit-shapes-menu"
+ },
+ {
+  "id": "pdf-edit-shapes-ellipse",
+  "labelKey": "pdfShape.kindEllipse",
+  "tab": "edit",
+  "group": "pdf-edit-content-group",
+  "menu": "pdf-edit-shapes-menu"
+ },
+ {
+  "id": "pdf-edit-shapes-cloud",
+  "labelKey": "pdfShape.kindCloud",
+  "tab": "edit",
+  "group": "pdf-edit-content-group",
+  "menu": "pdf-edit-shapes-menu"
+ },
+ {
+  "id": "pdf-edit-shapes-polygon",
+  "labelKey": "pdfShape.kindPolygon",
+  "tab": "edit",
+  "group": "pdf-edit-content-group",
+  "menu": "pdf-edit-shapes-menu"
+ },
+ {
+  "id": "pdf-edit-links-external",
+  "labelKey": "pdfViewer.linkUrlLabel",
+  "tab": "edit",
+  "group": "pdf-edit-content-group",
+  "menu": "pdf-edit-links-menu"
+ },
+ {
+  "id": "pdf-edit-links-internal",
+  "labelKey": "pdfViewer.linkGoToPageLabel",
+  "tab": "edit",
+  "group": "pdf-edit-content-group",
+  "menu": "pdf-edit-links-menu"
+ },
+ {
+  "id": "pdf-comment-undo-ink",
+  "labelKey": "pdfInk.undoLast",
+  "tab": "annotate",
+  "group": "pdf-comment-primary-group",
+  "menu": "pdf-comment-draw-menu"
+ }
+]

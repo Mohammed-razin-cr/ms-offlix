@@ -1,0 +1,694 @@
+{
+ "faces": {
+  "apple-sd-gothic-neo": {
+   "400": "apple-sd-gothic-neo-400.woff2",
+   "700": "apple-sd-gothic-neo-700.woff2"
+  },
+  "batang": {
+   "400": "batang-400.woff2"
+  },
+  "dengxian": {
+   "400": "dengxian-400.woff2",
+   "700": "dengxian-700.woff2"
+  },
+  "dengxian-light": {
+   "400": "dengxian-light-400.woff2"
+  },
+  "dfkai-sb": {
+   "400": "dfkai-sb-400.woff2"
+  },
+  "dotum": {
+   "400": "dotum-400.woff2"
+  },
+  "excel-yu-gothic": {
+   "400": "excel-yu-gothic-400.woff2",
+   "700": "excel-yu-gothic-700.woff2"
+  },
+  "excel-yu-gothic-light": {
+   "400": "excel-yu-gothic-light-400.woff2"
+  },
+  "excel-yu-gothic-medium": {
+   "400": "excel-yu-gothic-medium-400.woff2"
+  },
+  "fangsong": {
+   "400": "fangsong-400.woff2"
+  },
+  "gulim": {
+   "400": "gulim-400.woff2"
+  },
+  "heiti-sc": {
+   "400": "heiti-sc-400.woff2",
+   "700": "heiti-sc-700.woff2"
+  },
+  "hg-gothic-e": {
+   "400": "hg-gothic-e-400.woff2"
+  },
+  "hg-maru-gothic-mpro": {
+   "400": "hg-maru-gothic-mpro-400.woff2"
+  },
+  "hg-mincho-e": {
+   "400": "hg-mincho-e-400.woff2"
+  },
+  "hg-soei-kakugothic-ub": {
+   "400": "hg-soei-kakugothic-ub-400.woff2"
+  },
+  "hgp-gothic-e": {
+   "400": "hgp-gothic-e-400.woff2"
+  },
+  "hgp-mincho-e": {
+   "400": "hgp-mincho-e-400.woff2"
+  },
+  "hgp-soei-kakugothic-ub": {
+   "400": "hgp-soei-kakugothic-ub-400.woff2"
+  },
+  "hgs-gothic-e": {
+   "400": "hgs-gothic-e-400.woff2"
+  },
+  "hgs-mincho-e": {
+   "400": "hgs-mincho-e-400.woff2"
+  },
+  "hgs-soei-kakugothic-ub": {
+   "400": "hgs-soei-kakugothic-ub-400.woff2"
+  },
+  "hiragino-mincho": {
+   "400": "hiragino-mincho-400.woff2",
+   "700": "hiragino-mincho-700.woff2"
+  },
+  "hiragino-sans": {
+   "400": "hiragino-sans-400.woff2",
+   "700": "hiragino-sans-700.woff2"
+  },
+  "kaiti": {
+   "400": "kaiti-400.woff2"
+  },
+  "malgun-gothic": {
+   "400": "malgun-gothic-400.woff2",
+   "700": "malgun-gothic-700.woff2"
+  },
+  "meiryo": {
+   "400": "meiryo-400.woff2",
+   "700": "meiryo-700.woff2"
+  },
+  "meiryo-ui": {
+   "400": "meiryo-ui-400.woff2",
+   "700": "meiryo-ui-700.woff2"
+  },
+  "microsoft-jhenghei": {
+   "400": "microsoft-jhenghei-400.woff2",
+   "700": "microsoft-jhenghei-700.woff2"
+  },
+  "microsoft-yahei": {
+   "400": "microsoft-yahei-400.woff2",
+   "700": "microsoft-yahei-700.woff2"
+  },
+  "microsoft-yahei-light": {
+   "400": "microsoft-yahei-light-400.woff2"
+  },
+  "mingliu": {
+   "400": "mingliu-400.woff2"
+  },
+  "ms-gothic": {
+   "400": "ms-gothic-400.woff2"
+  },
+  "ms-mincho": {
+   "400": "ms-mincho-400.woff2"
+  },
+  "ms-pgothic": {
+   "400": "ms-pgothic-400.woff2"
+  },
+  "ms-pmincho": {
+   "400": "ms-pmincho-400.woff2"
+  },
+  "ms-ui-gothic": {
+   "400": "ms-ui-gothic-400.woff2"
+  },
+  "pingfang-sc": {
+   "400": "pingfang-sc-400.woff2",
+   "700": "pingfang-sc-700.woff2"
+  },
+  "pingfang-tc": {
+   "400": "pingfang-tc-400.woff2",
+   "700": "pingfang-tc-700.woff2"
+  },
+  "pmingliu": {
+   "400": "pmingliu-400.woff2"
+  },
+  "simhei": {
+   "400": "simhei-400.woff2"
+  },
+  "simsun": {
+   "400": "simsun-400.woff2"
+  },
+  "songti-sc": {
+   "400": "songti-sc-400.woff2",
+   "700": "songti-sc-700.woff2"
+  },
+  "yu-gothic": {
+   "400": "yu-gothic-400.woff2",
+   "700": "yu-gothic-700.woff2"
+  },
+  "yu-gothic-light": {
+   "400": "yu-gothic-light-400.woff2"
+  },
+  "yu-gothic-medium": {
+   "400": "yu-gothic-medium-400.woff2"
+  },
+  "yu-mincho": {
+   "400": "yu-mincho-400.woff2"
+  },
+  "yu-mincho-demibold": {
+   "400": "yu-mincho-demibold-400.woff2"
+  },
+  "yu-mincho-light": {
+   "400": "yu-mincho-light-400.woff2"
+  }
+ },
+ "names": {
+  "apple sd gothic neo": "apple-sd-gothic-neo",
+  "applesdgothicneo-regular": "apple-sd-gothic-neo",
+  "batang": "batang",
+  "dengxian": "dengxian",
+  "dengxian light": "dengxian-light",
+  "dfkai-sb": "dfkai-sb",
+  "dotum": "dotum",
+  "fangsong": "fangsong",
+  "fangsong_gb2312": "fangsong",
+  "gulim": "gulim",
+  "heiti sc": "heiti-sc",
+  "heiti tc": "heiti-sc",
+  "hggothice": "hg-gothic-e",
+  "hgmarugothicmpro": "hg-maru-gothic-mpro",
+  "hgminchoe": "hg-mincho-e",
+  "hgpgothice": "hgp-gothic-e",
+  "hgpminchoe": "hgp-mincho-e",
+  "hgpsoeikakugothicub": "hgp-soei-kakugothic-ub",
+  "hgp創英角ｺﾞｼｯｸub": "hgp-soei-kakugothic-ub",
+  "hgp明朝e": "hgp-mincho-e",
+  "hgpｺﾞｼｯｸe": "hgp-gothic-e",
+  "hgsgothice": "hgs-gothic-e",
+  "hgsminchoe": "hgs-mincho-e",
+  "hgsoeikakugothicub": "hg-soei-kakugothic-ub",
+  "hgssoeikakugothicub": "hgs-soei-kakugothic-ub",
+  "hgs創英角ｺﾞｼｯｸub": "hgs-soei-kakugothic-ub",
+  "hgs明朝e": "hgs-mincho-e",
+  "hgsｺﾞｼｯｸe": "hgs-gothic-e",
+  "hg丸ｺﾞｼｯｸm-pro": "hg-maru-gothic-mpro",
+  "hg創英角ｺﾞｼｯｸub": "hg-soei-kakugothic-ub",
+  "hg明朝e": "hg-mincho-e",
+  "hgｺﾞｼｯｸe": "hg-gothic-e",
+  "hiragino kaku gothic pro": "hiragino-sans",
+  "hiragino kaku gothic pron": "hiragino-sans",
+  "hiragino mincho pro": "hiragino-mincho",
+  "hiragino mincho pron": "hiragino-mincho",
+  "hiragino sans": "hiragino-sans",
+  "kaiti": "kaiti",
+  "kaiti_gb2312": "kaiti",
+  "malgun gothic": "malgun-gothic",
+  "meiryo": "meiryo",
+  "meiryo ui": "meiryo-ui",
+  "microsoft jhenghei": "microsoft-jhenghei",
+  "microsoft yahei": "microsoft-yahei",
+  "microsoft yahei light": "microsoft-yahei-light",
+  "microsoft yahei ui": "microsoft-yahei",
+  "microsoft yahei ui light": "microsoft-yahei-light",
+  "mingliu": "mingliu",
+  "ms gothic": "ms-gothic",
+  "ms mincho": "ms-mincho",
+  "ms pgothic": "ms-pgothic",
+  "ms pmincho": "ms-pmincho",
+  "ms ui gothic": "ms-ui-gothic",
+  "nsimsun": "simsun",
+  "pingfang hk": "pingfang-tc",
+  "pingfang sc": "pingfang-sc",
+  "pingfang tc": "pingfang-tc",
+  "pingfang-sc-regular": "pingfang-sc",
+  "pingfangsc-regular": "pingfang-sc",
+  "pingfangsc-semibold": "pingfang-sc",
+  "pmingliu": "pmingliu",
+  "simhei": "simhei",
+  "simsun": "simsun",
+  "songti sc": "songti-sc",
+  "songti tc": "songti-sc",
+  "yu gothic": "yu-gothic",
+  "yu gothic light": "yu-gothic-light",
+  "yu gothic medium": "yu-gothic-medium",
+  "yu mincho": "yu-mincho",
+  "yu mincho demibold": "yu-mincho-demibold",
+  "yu mincho light": "yu-mincho-light",
+  "ヒラギノ明朝 pro w3": "hiragino-mincho",
+  "ヒラギノ明朝 pron w3": "hiragino-mincho",
+  "ヒラギノ角ゴ pro w3": "hiragino-sans",
+  "ヒラギノ角ゴ pron w3": "hiragino-sans",
+  "ヒラギノ角ゴシック": "hiragino-sans",
+  "メイリオ": "meiryo",
+  "仿宋": "fangsong",
+  "仿宋_gb2312": "fangsong",
+  "宋体": "simsun",
+  "宋体-简": "songti-sc",
+  "微軟正黑體": "microsoft-jhenghei",
+  "微软雅黑": "microsoft-yahei",
+  "微软雅黑 light": "microsoft-yahei-light",
+  "新宋体": "simsun",
+  "新細明體": "pmingliu",
+  "楷体": "kaiti",
+  "楷体_gb2312": "kaiti",
+  "標楷體": "dfkai-sb",
+  "游ゴシック": "yu-gothic",
+  "游ゴシック light": "yu-gothic-light",
+  "游ゴシック medium": "yu-gothic-medium",
+  "游明朝": "yu-mincho",
+  "游明朝 demibold": "yu-mincho-demibold",
+  "游明朝 light": "yu-mincho-light",
+  "等线": "dengxian",
+  "等线 light": "dengxian-light",
+  "細明體": "mingliu",
+  "苹方-简": "pingfang-sc",
+  "苹方-繁": "pingfang-tc",
+  "黑体": "simhei",
+  "黑体-简": "heiti-sc",
+  "굴림": "gulim",
+  "돋움": "dotum",
+  "맑은 고딕": "malgun-gothic",
+  "바탕": "batang",
+  "ｍｓ ゴシック": "ms-gothic",
+  "ｍｓ 明朝": "ms-mincho",
+  "ｍｓ ｐゴシック": "ms-pgothic",
+  "ｍｓ ｐ明朝": "ms-pmincho"
+ },
+ "ranges": {
+  "apple-sd-gothic-neo": "U+0020-007E,U+00A0-00A5,U+00A7-00AD,U+00B0-00B4,U+00B6-00BF,U+00C4-00C6,U+00CB,U+00CF-00D0,U+00D6-00D8,U+00DC,U+00DE-00DF,U+00E4-00E6,U+00EB,U+00F0,U+00F6-00F8,U+00FC,U+00FE-00FF,U+0391-03A1,U+03A3-03AB,U+03B1-03C1,U+03C3-03CB,U+0401,U+040E,U+0410-044F,U+0451,U+045E,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "batang": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "dengxian": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401,U+040D-040E,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "dengxian-light": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401,U+040D-040E,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "dfkai-sb": "U+0020-007E,U+00A0,U+00B7,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "dotum": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "excel-yu-gothic": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "excel-yu-gothic-light": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "excel-yu-gothic-medium": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "fangsong": "U+0020-007E,U+00A4,U+00A7-00A8,U+00B0-00B1,U+00B7,U+00D7,U+00E0-00E1,U+00E8-00EA,U+00EC-00ED,U+00F2-00F3,U+00F7,U+00F9-00FA,U+00FC,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2026",
+  "gulim": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "heiti-sc": "U+0020-007E,U+00A1-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hg-gothic-e": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hg-maru-gothic-mpro": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hg-mincho-e": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hg-soei-kakugothic-ub": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hgp-gothic-e": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+3000-3003,U+3005-3019,U+301C-301D,U+301F-3020,U+3033-3035,U+303B-303D,U+3041-3096,U+3099-30FF,U+FF01-FF9F",
+  "hgp-mincho-e": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+3000-3003,U+3005-3019,U+301C-301D,U+301F-3020,U+3033-3035,U+303B-303D,U+3041-3096,U+3099-30FF,U+FF01-FF9F",
+  "hgp-soei-kakugothic-ub": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+3000-3003,U+3005-3019,U+301C-301D,U+301F-3020,U+3033-3035,U+303B-303D,U+3041-3096,U+3099-30FF,U+FF01-FF9F",
+  "hgs-gothic-e": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hgs-mincho-e": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hgs-soei-kakugothic-ub": "U+0020-007E,U+00A0-00B4,U+00B6-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hiragino-mincho": "U+0020-007E,U+00A0-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "hiragino-sans": "U+0020-007E,U+00A0-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "kaiti": "U+0020-007E,U+00A4,U+00A7-00A8,U+00B0-00B1,U+00B7,U+00D7,U+00E0-00E1,U+00E8-00EA,U+00EC-00ED,U+00F2-00F3,U+00F7,U+00F9-00FA,U+00FC,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2026",
+  "malgun-gothic": "U+0020-007E,U+00A0-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "meiryo": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "meiryo-ui": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+3000-3020,U+3030-3037,U+303B-303D,U+3041-3096,U+3099-30FF,U+FF01-FF9F",
+  "microsoft-jhenghei": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "microsoft-yahei": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "microsoft-yahei-light": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "mingliu": "U+0020-007E,U+00A0-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "ms-gothic": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "ms-mincho": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "ms-pgothic": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+3000-3020,U+3030-3037,U+303B-303D,U+3041-3096,U+3099-30FF,U+FF01-FF9F",
+  "ms-pmincho": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+3000-3020,U+3030-3037,U+303B-303D,U+3041-3096,U+3099-30FF,U+FF01-FF9F",
+  "ms-ui-gothic": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+3000-3020,U+3030-3037,U+303B-303D,U+3041-3096,U+3099-30FF,U+FF01-FF9F",
+  "pingfang-sc": "U+0020-007E,U+00A0-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "pingfang-tc": "U+0020-007E,U+00A0-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "pmingliu": "U+0020-007E,U+00A0-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "simhei": "U+0020-007E,U+00A4,U+00A7-00A8,U+00B0-00B1,U+00B7,U+00D7,U+00E0-00E1,U+00E8-00EA,U+00EC-00ED,U+00F2-00F3,U+00F7,U+00F9-00FA,U+00FC,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2026",
+  "simsun": "U+0020-007E,U+00A0-00FF,U+0391-03A1,U+03A3-03A9,U+03B1-03C1,U+03C3-03C9,U+0401,U+0410-044F,U+0451,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "songti-sc": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "yu-gothic": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "yu-gothic-light": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "yu-gothic-medium": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "yu-mincho": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "yu-mincho-demibold": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026",
+  "yu-mincho-light": "U+0020-007E,U+00A0-00FF,U+0386,U+0388-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-044F,U+0451-045C,U+045E-045F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026"
+ },
+ "recuts": {
+  "yu-gothic": "excel-yu-gothic",
+  "yu-gothic-light": "excel-yu-gothic-light",
+  "yu-gothic-medium": "excel-yu-gothic-medium"
+ },
+ "server": {
+  "apple-sd-gothic-neo": {
+   "family": "MRAI-Metric-AppleSDGothicNeo",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/apple-sd-gothic-neo-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/apple-sd-gothic-neo-700.ttf.gz"
+   },
+   "source": "noto-sans-kr"
+  },
+  "batang": {
+   "family": "MRAI-Metric-Batang",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/batang-400.ttf.gz"
+   },
+   "source": "noto-serif-kr"
+  },
+  "dengxian": {
+   "family": "MRAI-Metric-DengXian",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/dengxian-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/dengxian-700.ttf.gz"
+   },
+   "source": "noto-sans-sc"
+  },
+  "dengxian-light": {
+   "family": "MRAI-Metric-DengXianLight",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/dengxian-light-400.ttf.gz"
+   },
+   "source": "noto-sans-sc"
+  },
+  "dfkai-sb": {
+   "family": "MRAI-Metric-DFKai-SB",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/dfkai-sb-400.ttf.gz"
+   },
+   "source": "lxgw-wenkai-tc"
+  },
+  "dotum": {
+   "family": "MRAI-Metric-Dotum",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/dotum-400.ttf.gz"
+   },
+   "source": "noto-sans-kr"
+  },
+  "excel-yu-gothic": {
+   "family": "MRAI-Metric-ExcelYuGothic",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/excel-yu-gothic-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/excel-yu-gothic-700.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "excel-yu-gothic-light": {
+   "family": "MRAI-Metric-ExcelYuGothicLight",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/excel-yu-gothic-light-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "excel-yu-gothic-medium": {
+   "family": "MRAI-Metric-ExcelYuGothicMedium",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/excel-yu-gothic-medium-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "fangsong": {
+   "family": "MRAI-Metric-FangSong",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/fangsong-400.ttf.gz"
+   },
+   "source": "noto-serif-sc"
+  },
+  "gulim": {
+   "family": "MRAI-Metric-Gulim",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/gulim-400.ttf.gz"
+   },
+   "source": "noto-sans-kr"
+  },
+  "heiti-sc": {
+   "family": "MRAI-Metric-HeitiSC",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/heiti-sc-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/heiti-sc-700.ttf.gz"
+   },
+   "source": "noto-sans-sc"
+  },
+  "hg-gothic-e": {
+   "family": "MRAI-Metric-HGGothicE",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hg-gothic-e-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "hg-maru-gothic-mpro": {
+   "family": "MRAI-Metric-HGMaruGothicMPRO",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hg-maru-gothic-mpro-400.ttf.gz"
+   },
+   "source": "varela-round"
+  },
+  "hg-mincho-e": {
+   "family": "MRAI-Metric-HGMinchoE",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hg-mincho-e-400.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  },
+  "hg-soei-kakugothic-ub": {
+   "family": "MRAI-Metric-HGSoeiKakugothicUB",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hg-soei-kakugothic-ub-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "hgp-gothic-e": {
+   "family": "MRAI-Metric-HGPGothicE",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hgp-gothic-e-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "hgp-mincho-e": {
+   "family": "MRAI-Metric-HGPMinchoE",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hgp-mincho-e-400.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  },
+  "hgp-soei-kakugothic-ub": {
+   "family": "MRAI-Metric-HGPSoeiKakugothicUB",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hgp-soei-kakugothic-ub-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "hgs-gothic-e": {
+   "family": "MRAI-Metric-HGSGothicE",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hgs-gothic-e-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "hgs-mincho-e": {
+   "family": "MRAI-Metric-HGSMinchoE",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hgs-mincho-e-400.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  },
+  "hgs-soei-kakugothic-ub": {
+   "family": "MRAI-Metric-HGSSoeiKakugothicUB",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hgs-soei-kakugothic-ub-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "hiragino-mincho": {
+   "family": "MRAI-Metric-HiraginoMinchoProN",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hiragino-mincho-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/hiragino-mincho-700.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  },
+  "hiragino-sans": {
+   "family": "MRAI-Metric-HiraginoSans",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/hiragino-sans-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/hiragino-sans-700.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "kaiti": {
+   "family": "MRAI-Metric-KaiTi",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/kaiti-400.ttf.gz"
+   },
+   "source": "lxgw-wenkai-tc"
+  },
+  "malgun-gothic": {
+   "family": "MRAI-Metric-MalgunGothic",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/malgun-gothic-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/malgun-gothic-700.ttf.gz"
+   },
+   "source": "noto-sans-kr"
+  },
+  "meiryo": {
+   "family": "MRAI-Metric-Meiryo",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/meiryo-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/meiryo-700.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "meiryo-ui": {
+   "family": "MRAI-Metric-MeiryoUI",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/meiryo-ui-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/meiryo-ui-700.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "microsoft-jhenghei": {
+   "family": "MRAI-Metric-MicrosoftJhengHei",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/microsoft-jhenghei-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/microsoft-jhenghei-700.ttf.gz"
+   },
+   "source": "noto-sans-tc"
+  },
+  "microsoft-yahei": {
+   "family": "MRAI-Metric-MicrosoftYaHei",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/microsoft-yahei-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/microsoft-yahei-700.ttf.gz"
+   },
+   "source": "noto-sans-sc"
+  },
+  "microsoft-yahei-light": {
+   "family": "MRAI-Metric-MicrosoftYaHeiLight",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/microsoft-yahei-light-400.ttf.gz"
+   },
+   "source": "noto-sans-sc"
+  },
+  "mingliu": {
+   "family": "MRAI-Metric-MingLiU",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/mingliu-400.ttf.gz"
+   },
+   "source": "noto-serif-tc"
+  },
+  "ms-gothic": {
+   "family": "MRAI-Metric-MSGothic",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/ms-gothic-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "ms-mincho": {
+   "family": "MRAI-Metric-MSMincho",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/ms-mincho-400.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  },
+  "ms-pgothic": {
+   "family": "MRAI-Metric-MSPGothic",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/ms-pgothic-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "ms-pmincho": {
+   "family": "MRAI-Metric-MSPMincho",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/ms-pmincho-400.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  },
+  "ms-ui-gothic": {
+   "family": "MRAI-Metric-MSUIGothic",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/ms-ui-gothic-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "pingfang-sc": {
+   "family": "MRAI-Metric-PingFangSC",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/pingfang-sc-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/pingfang-sc-700.ttf.gz"
+   },
+   "source": "noto-sans-sc"
+  },
+  "pingfang-tc": {
+   "family": "MRAI-Metric-PingFangTC",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/pingfang-tc-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/pingfang-tc-700.ttf.gz"
+   },
+   "source": "noto-sans-tc"
+  },
+  "pmingliu": {
+   "family": "MRAI-Metric-PMingLiU",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/pmingliu-400.ttf.gz"
+   },
+   "source": "noto-serif-tc"
+  },
+  "simhei": {
+   "family": "MRAI-Metric-SimHei",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/simhei-400.ttf.gz"
+   },
+   "source": "noto-sans-sc"
+  },
+  "simsun": {
+   "family": "MRAI-Metric-SimSun",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/simsun-400.ttf.gz"
+   },
+   "source": "noto-serif-sc"
+  },
+  "songti-sc": {
+   "family": "MRAI-Metric-SongtiSC",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/songti-sc-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/songti-sc-700.ttf.gz"
+   },
+   "source": "noto-serif-sc"
+  },
+  "yu-gothic": {
+   "family": "MRAI-Metric-YuGothic",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/yu-gothic-400.ttf.gz",
+    "700": "metric-clones/ttf/cjk-latin/yu-gothic-700.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "yu-gothic-light": {
+   "family": "MRAI-Metric-YuGothicLight",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/yu-gothic-light-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "yu-gothic-medium": {
+   "family": "MRAI-Metric-YuGothicMedium",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/yu-gothic-medium-400.ttf.gz"
+   },
+   "source": "noto-sans-jp"
+  },
+  "yu-mincho": {
+   "family": "MRAI-Metric-YuMincho",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/yu-mincho-400.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  },
+  "yu-mincho-demibold": {
+   "family": "MRAI-Metric-YuMinchoDemibold",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/yu-mincho-demibold-400.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  },
+  "yu-mincho-light": {
+   "family": "MRAI-Metric-YuMinchoLight",
+   "files": {
+    "400": "metric-clones/ttf/cjk-latin/yu-mincho-light-400.ttf.gz"
+   },
+   "source": "noto-serif-jp"
+  }
+ }
+}

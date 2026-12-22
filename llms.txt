@@ -1,0 +1,8 @@
+# ms-Offlix
+
+> An open-source local workspace for documents, spreadsheets, presentations, PDF, and code. Based on the MR Office editors.
+
+- [Getting started and supported formats](https://github.com/Mohammed-razin-cr/ms-offlix#readme)
+- [Desktop build guide](https://github.com/Mohammed-razin-cr/ms-offlix/tree/main/apps/desktop)
+- [Source code](https://github.com/Mohammed-razin-cr/ms-offlix)
+- [MR Office upstream](https://mroffice.ai)

@@ -1,0 +1,38 @@
+{
+  "name": "@mrnote/slides",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "description": "MRNote's presentation editor.",
+  "homepage": "https://mr-note.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mrnote-ai/MRNote.git",
+    "directory": "packages/slides"
+  },
+  "exports": {
+    ".": "./src/index.tsx",
+    "./*": "./src/*"
+  },
+  "sideEffects": [
+    "*.css",
+    "**/*.css"
+  ],
+  "dependencies": {
+    "@mrnote/code": "*",
+    "@mrnote/core": "*",
+    "@mrnote/docs": "*",
+    "@mrnote/sheets": "*",
+    "fflate": "0.8.2",
+    "lucide-react": "0.577.0",
+    "modern-screenshot": "4.7.0",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "yjs": "13.6.31"
+  },
+  "peerDependencies": {
+    "react": ">=19",
+    "react-dom": ">=19"
+  }
+}

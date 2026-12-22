@@ -1,0 +1,47 @@
+{
+  "sourceCommit": "537de0d957c802dda4f99afc123fc01d1731886d",
+  "editors": [
+    "code",
+    "pdf",
+    "docs",
+    "sheets",
+    "slides"
+  ],
+  "counts": {
+    "code": {
+      "files": 160,
+      "lines": 102765,
+      "stubs": 0
+    },
+    "pdf": {
+      "files": 760,
+      "lines": 483859,
+      "stubs": 0
+    },
+    "docs": {
+      "files": 399,
+      "lines": 211809,
+      "stubs": 0
+    },
+    "sheets": {
+      "files": 573,
+      "lines": 327465,
+      "stubs": 0
+    },
+    "slides": {
+      "files": 358,
+      "lines": 178090,
+      "stubs": 0
+    },
+    "core": {
+      "files": 2087,
+      "lines": 988578,
+      "stubs": 116
+    }
+  },
+  "frozen": {
+    "date": "2026-11-26",
+    "published": "77a57b8"
+  },
+  "generatedBy": "MR Note scripts/open-editors/export.mjs"
+}

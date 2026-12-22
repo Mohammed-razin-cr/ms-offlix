@@ -1,0 +1,91 @@
+{
+  "attribute": "roomMarks",
+  "carriers": [
+    "bookmarkPoint",
+    "citation",
+    "crossRef",
+    "documentField",
+    "footnoteRef",
+    "inlineChart",
+    "inlineDocumentShape",
+    "inlineImage",
+    "inlineMath",
+    "mergeField",
+    "mrLink",
+    "mrLiveField",
+    "mrMeetingCite",
+    "mrMention",
+    "rangePermission",
+    "ruby",
+    "sourcePageBreak"
+  ],
+  "ownedMarks": {
+    "crossRef": [
+      "bold",
+      "comment",
+      "fontCjkFamily",
+      "fontFamily",
+      "fontSize",
+      "italic",
+      "strike",
+      "subscript",
+      "superscript",
+      "textColor",
+      "underline"
+    ],
+    "documentField": [
+      "bold",
+      "comment",
+      "fontCjkFamily",
+      "fontFamily",
+      "fontSize",
+      "italic",
+      "strike",
+      "subscript",
+      "superscript",
+      "textColor",
+      "trackInsertion",
+      "underline"
+    ],
+    "footnoteRef": [
+      "trackInsertion"
+    ],
+    "inlineMath": [
+      "bold",
+      "fontCjkFamily",
+      "fontFamily",
+      "fontSize",
+      "italic",
+      "strike",
+      "subscript",
+      "superscript",
+      "textColor",
+      "trackInsertion",
+      "underline"
+    ],
+    "mergeField": [
+      "bold",
+      "fontCjkFamily",
+      "fontFamily",
+      "fontSize",
+      "italic",
+      "strike",
+      "subscript",
+      "superscript",
+      "textColor",
+      "underline"
+    ],
+    "ruby": [
+      "bold",
+      "fontCjkFamily",
+      "fontFamily",
+      "fontSize",
+      "italic",
+      "strike",
+      "subscript",
+      "superscript",
+      "textColor",
+      "underline"
+    ]
+  }
+}

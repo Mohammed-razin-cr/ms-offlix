@@ -1,0 +1,21 @@
+/* The caret after what a peer is typing into their cell (before Enter). */
+.caret {
+  display: inline-block;
+  width: 1.5px;
+  height: 1.1em;
+  margin-inline-start: 1px;
+  flex: none;
+  animation: draftCaretBlink 1s steps(1) infinite;
+}
+
+@keyframes draftCaretBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caret {
+    animation: none;
+  }
+}

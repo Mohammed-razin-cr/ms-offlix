@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+apps/playground/public/fonts/office/
+apps/desktop/component/
+apps/desktop/release/
+.env
+.env.*
+!.env.example

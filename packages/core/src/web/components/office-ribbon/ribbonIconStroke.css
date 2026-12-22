@@ -1,0 +1,11 @@
+ 
+.office-icon-stroke-unified svg:not([data-ink-glyph], [data-office-border-preset], [data-line-sample], [data-stroke-sample], [data-icon-stroke-keep]) path:not([data-icon-stroke-keep]),
+.office-icon-stroke-unified svg:not([data-ink-glyph], [data-office-border-preset], [data-line-sample], [data-stroke-sample], [data-icon-stroke-keep]) line:not([data-icon-stroke-keep]),
+.office-icon-stroke-unified svg:not([data-ink-glyph], [data-office-border-preset], [data-line-sample], [data-stroke-sample], [data-icon-stroke-keep]) rect:not([data-icon-stroke-keep]),
+.office-icon-stroke-unified svg:not([data-ink-glyph], [data-office-border-preset], [data-line-sample], [data-stroke-sample], [data-icon-stroke-keep]) circle:not([data-icon-stroke-keep]),
+.office-icon-stroke-unified svg:not([data-ink-glyph], [data-office-border-preset], [data-line-sample], [data-stroke-sample], [data-icon-stroke-keep]) ellipse:not([data-icon-stroke-keep]),
+.office-icon-stroke-unified svg:not([data-ink-glyph], [data-office-border-preset], [data-line-sample], [data-stroke-sample], [data-icon-stroke-keep]) polyline:not([data-icon-stroke-keep]),
+.office-icon-stroke-unified svg:not([data-ink-glyph], [data-office-border-preset], [data-line-sample], [data-stroke-sample], [data-icon-stroke-keep]) polygon:not([data-icon-stroke-keep]) {
+  stroke-width: var(--office-icon-stroke) !important;
+  vector-effect: non-scaling-stroke;
+}

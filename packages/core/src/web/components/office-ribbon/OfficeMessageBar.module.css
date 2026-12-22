@@ -1,0 +1,99 @@
+/* The ribbon card's last row (the card is a wrapping flex row): the whole
+   width, after the tab row and the command strip whatever order the editor
+   renders them in, growing the card by its bars. */
+.host {
+  order: 9999;
+  flex: 1 0 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.bar {
+  --bar-tone: var(--console-warning, #c2410c);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid color-mix(in srgb, var(--bar-tone) 32%, transparent);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--bar-tone) 9%, var(--office-ribbon-surface, #fff));
+  color: var(--console-text-primary, #34333e);
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: normal;
+}
+.bar[data-intent="error"] {
+  --bar-tone: var(--console-danger, #b4533c);
+}
+.bar[data-intent="success"] {
+  --bar-tone: var(--console-accent, #0d9488);
+}
+.bar[data-intent="info"] {
+  --bar-tone: var(--console-text-secondary, #72717f);
+}
+
+.icon {
+  flex: none;
+  color: var(--bar-tone);
+}
+
+/* The words take the line; past it they wrap, and the action goes under them. */
+.body {
+   
+  flex: 1 1 8em;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.detail {
+  margin-inline-start: 6px;
+  color: var(--console-text-secondary, #72717f);
+}
+
+.action {
+  flex: none;
+  min-height: 28px;
+  padding: 0 12px;
+  border: 1px solid color-mix(in srgb, var(--bar-tone) 45%, transparent);
+  border-radius: 6px;
+  background: var(--office-ribbon-surface, #fff);
+  color: var(--console-text-primary, #34333e);
+  font: inherit;
+  font-weight: 600;
+  white-space: normal;
+  cursor: pointer;
+}
+.action:hover {
+  background: color-mix(in srgb, var(--bar-tone) 12%, var(--office-ribbon-surface, #fff));
+}
+.action:focus-visible,
+.dismiss:focus-visible {
+  outline: 2px solid var(--console-accent, #0d9488);
+  outline-offset: 1px;
+}
+
+.dismiss {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-inline-start: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--console-text-secondary, #72717f);
+  cursor: pointer;
+}
+.dismiss:hover {
+  background: color-mix(in srgb, var(--console-text-primary, #34333e) 8%, transparent);
+}
