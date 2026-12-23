@@ -192,8 +192,7 @@ await exercise("Create Office-format files from the workspace", async (page) => 
   ]) {
     await page.locator(".pg-bar").getByRole("button", { name: "New", exact: true }).click();
     await page.getByRole("dialog", { name: "Create a new file" }).getByRole("button", { name: label, exact: true }).click();
-    await page.waitForFunction(() => document.querySelector(".pg-editor:not([hidden])") && !document.querySelector(".pg-editor:not([hidden]) .pg-loading"));
-    await page.waitForTimeout(1200);
+    await page.getByRole("tab", { selected: true, name: new RegExp(`\\.${extension}$`) }).waitFor();
     const saved = await download(page, () => page.locator(".pg-bar").getByRole("button", { name: "Save", exact: true }).click(), "created." + extension);
     assert.ok(officePart(saved, part));
   }
