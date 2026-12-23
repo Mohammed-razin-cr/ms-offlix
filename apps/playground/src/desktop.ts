@@ -3,6 +3,7 @@
  * Copyright (C) 2026 MRNote. SPDX-License-Identifier: AGPL-3.0-only
  * Licensed under the GNU AGPL v3 with the additional terms in NOTICE.md.
  */
+import { createAndroidBridge } from "./android";
 // The desktop app's bridge (apps/desktop/src/preload.ts), present only when
 // the playground runs inside MR Office Editors: files come from the computer
 // with a handle, and Save writes them back there instead of downloading.
@@ -34,7 +35,7 @@ export interface DesktopBridge {
 }
 
 export function desktopBridge(): DesktopBridge | null {
-  return (globalThis as { mrofficeEditorsDesktop?: DesktopBridge }).mrofficeEditorsDesktop ?? null;
+  return (globalThis as { mrofficeEditorsDesktop?: DesktopBridge }).mrofficeEditorsDesktop ?? createAndroidBridge();
 }
 
 const REFUSED: Record<string, string> = {

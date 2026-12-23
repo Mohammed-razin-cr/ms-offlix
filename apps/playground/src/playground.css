@@ -325,6 +325,7 @@ body { background: var(--bg-base, #f7f9f6); }
 }
 @media (max-width: 480px) {
   .pg-bar { min-height: 54px; padding-inline: 11px; gap: 7px; }
+  .pg-shell[data-platform="android"] .pg-bar { flex-wrap: wrap; padding-block: 6px; }
   .pg-brand { font-size: 18px; gap: 6px; }
   .pg-brand-mark { width: 28px; height: 28px; }
   .pg-desktop-only { display: none; }

@@ -1,0 +1,44 @@
+plugins {
+    id 'com.android.application' version '8.13.1'
+}
+
+android {
+    namespace 'app.msofflix.workspace'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'app.msofflix.workspace'
+        minSdk 26
+        targetSdk 35
+        versionCode 108
+        versionName '0.1.8'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir('generated/offlix/assets'))
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.14.0'
+    implementation 'androidx.core:core:1.13.1'
+}
+
+tasks.register('copyWorkspace', Sync) {
+    def workspace = rootProject.file('../playground/dist')
+    from(workspace)
+    from(['LICENSE', 'NOTICE.md', 'THIRD_PARTY_NOTICES.md'].collect { rootProject.file("../../${it}") }) {
+        into 'licenses/ms-offlix'
+    }
+    into layout.buildDirectory.dir('generated/offlix/assets')
+    doFirst {
+        if (!new File(workspace, 'index.html').isFile()) {
+            throw new GradleException('Run npm run build from the repository root first.')
+        }
+    }
+}
+
+tasks.named('preBuild').configure { dependsOn 'copyWorkspace' }

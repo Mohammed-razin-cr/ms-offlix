@@ -9,11 +9,13 @@ import { DESKTOP_DOWNLOAD_URL, EDITOR_LOCALES, browserDownloadHost, type EditorD
 import { OFFICE_EDITOR_IDS, OFFICE_FORMATS, isOfficeFile } from "@mrnote/core/office/formats";
 import { useToast } from "@mrnote/core/web/hooks/use-toast.ts";
 import { desktopBridge, refusedMessage } from "./desktop";
+import { MAX_ANDROID_FILE_BYTES } from "./android";
 import { EDITOR_LOADERS, type EditorId } from "./editors.generated";
 import { MAX_RECENT_BYTES, listRecent, readRecent, rememberRecent, removeRecent, setRecentPinned, type RecentEntry } from "./recent";
 import { Brand, EDITOR_ORDER, EditorIcon, Workspace } from "./Workspace";
 
 const DESKTOP = desktopBridge();
+const ANDROID = DESKTOP?.platform === "android";
 const SOURCE_URL = "https://github.com/Mohammed-razin-cr/ms-offlix";
 const UPSTREAM_URL = "https://mroffice.ai";
 const MAINTAINER = "Mohammed-razin-cr";
@@ -174,6 +176,7 @@ export function App() {
   const [recent, setRecent] = useState<RecentEntry[]>([]);
   const [historyUnavailable, setHistoryUnavailable] = useState(false);
   const [loadingEditors, setLoadingEditors] = useState<EditorId[]>([]);
+  const [saveReadyTabs, setSaveReadyTabs] = useState<string[]>([]);
   const [savingTabs, setSavingTabs] = useState<string[]>([]);
   const [dragging, setDragging] = useState(false);
   const [focusSearch, setFocusSearch] = useState(false);
@@ -360,6 +363,10 @@ export function App() {
         unsupported.push(picked.name);
         continue;
       }
+      if (ANDROID && picked.size > MAX_ANDROID_FILE_BYTES) {
+        unreadable.push(picked.name + " (over 64 MB)");
+        continue;
+      }
       try {
         opened.push({ id: nextId(), name: picked.name, bytes: new Uint8Array(await picked.arrayBuffer()) });
       } catch {
@@ -375,7 +382,7 @@ export function App() {
   }, [openFile]);
 
   const showOpen = useCallback((format?: "pdf") => {
-    if (!DESKTOP) {
+    if (!DESKTOP || ANDROID) {
       (format === "pdf" ? pdfInput : input).current?.click();
       return;
     }
@@ -471,8 +478,12 @@ export function App() {
 
   const register = useCallback((id: string, saver: () => Promise<SavedFile> | SavedFile) => {
     savers.current.set(id, saver);
+    setSaveReadyTabs([...savers.current.keys()]);
     return () => {
-      if (savers.current.get(id) === saver) savers.current.delete(id);
+      if (savers.current.get(id) === saver) {
+        savers.current.delete(id);
+        setSaveReadyTabs([...savers.current.keys()]);
+      }
     };
   }, []);
 
@@ -488,7 +499,7 @@ export function App() {
     const closing = tabsNow.current[index];
     if (!closing || saving.current.has(tabId)) return;
     if (closing.dirty && !window.confirm("Close " + (closing.title ?? closing.file.name) + " without saving your changes?")) return;
-    savers.current.delete(tabId);
+    if (savers.current.delete(tabId)) setSaveReadyTabs([...savers.current.keys()]);
     revisions.current.delete(tabId);
     mountedTabs.current.delete(tabId);
     if (closing.handle && nativeTabs.current.get(closing.handle) === tabId) nativeTabs.current.delete(closing.handle);
@@ -626,12 +637,14 @@ export function App() {
   const ThemeIcon = theme === "dark" ? Sun : Moon;
   const SaveIcon = DESKTOP ? Save : Download;
   const isSaving = !!active && savingTabs.includes(active);
+  const saveDisabled = !active || isSaving || !saveReadyTabs.includes(active);
   const editorLoading = active ? <div className="pg-loading" role="status">Loading editor…</div> : null;
   const languageNames = useMemo(() => new Intl.DisplayNames([locale], { type: "language" }), [locale]);
 
   return (
     <div
       className="pg-shell"
+      data-platform={ANDROID ? "android" : undefined}
       lang="en"
       onDragEnter={(event) => {
         if (!isFileDrag(event)) return;
@@ -660,12 +673,12 @@ export function App() {
             <FolderOpen aria-hidden="true" /> Open<span className="pg-desktop-only"> file</span>
           </button>
           {active && (
-            <button type="button" className="pg-button pg-primary" disabled={isSaving} onClick={() => void save(active)} title={"Save (" + SHORTCUT + "+S)"}>
+            <button type="button" className="pg-button pg-primary" disabled={saveDisabled} onClick={() => void save(active)} title={"Save (" + SHORTCUT + "+S)"}>
               <SaveIcon aria-hidden="true" /> {isSaving ? "Saving…" : "Save"}
             </button>
           )}
           {DESKTOP && active && (
-            <button type="button" className="pg-button pg-save-as" disabled={isSaving} aria-label="Save As" onClick={() => void save(active, true)} title={"Save As (" + SHORTCUT + "+Shift+S)"}>
+            <button type="button" className="pg-button pg-save-as" disabled={saveDisabled} aria-label="Save As" onClick={() => void save(active, true)} title={"Save As (" + SHORTCUT + "+Shift+S)"}>
               Save As
             </button>
           )}
@@ -773,7 +786,7 @@ export function App() {
           <h2 id="help-title">Help &amp; formats</h2>
           <form method="dialog"><button type="submit" className="pg-icon-button" aria-label="Close help"><X aria-hidden="true" /></button></form>
         </div>
-        <p>Open a file from your device or drag it into the workspace. {DESKTOP ? "Save writes to the original file when possible. Save As writes a separate copy." : "Save downloads a copy of your work."} Recent files keep up to 12 local copies, each up to 10 MB. Favorites are kept first.</p>
+        <p>Open a file from your device or drag it into the workspace. {ANDROID ? "Choose where to save the first copy. Use Save As to pick a new location." : DESKTOP ? "Save writes to the original file when possible. Save As writes a separate copy." : "Save downloads a copy of your work."} Recent files keep up to 12 local copies, each up to 10 MB. Favorites are kept first.</p>
         <dl className="pg-format-list">
           {EDITOR_ORDER.map((id) => (
             <div key={id}>

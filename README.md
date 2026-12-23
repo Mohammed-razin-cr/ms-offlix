@@ -5,9 +5,9 @@
 
 # ms-Offlix
 
-An open-source desktop workspace for documents, spreadsheets, slides, PDFs, and code. Open a file from your device, edit it, and save a local copy. The standalone editors also run in a browser and require no account.
+An open-source workspace for documents, spreadsheets, slides, PDFs, and code. Open a file from your device, edit it, and save a local copy. Use ms-Offlix on Windows, Android, or in a browser without an account.
 
-[Download the Windows x64 installer](https://github.com/Mohammed-razin-cr/ms-offlix/releases/latest) · [Report an issue](https://github.com/Mohammed-razin-cr/ms-offlix/issues)
+[Download the Windows x64 installer or Android APK](https://github.com/Mohammed-razin-cr/ms-offlix/releases/latest) · [Report an issue](https://github.com/Mohammed-razin-cr/ms-offlix/issues)
 
 ![ms-Offlix in Light mode with its file drop area, editor launcher, and recent files](docs/screenshots/ms-offlix-workspace.png)
 
@@ -15,7 +15,7 @@ An open-source desktop workspace for documents, spreadsheets, slides, PDFs, and 
 
 1. Drop a file onto the workspace or select **Open a file**. To start from scratch, choose an editor or use **New** to select an Office format.
 2. Switch between open files with the tabs. Select the ms-Offlix logo to return to the workspace. Files load when you first visit their tabs.
-3. Select **Save** to download a copy in the browser. On desktop, use **Save As** to choose a new destination. The first save of an imported Office file suggests a separate copy.
+3. Select **Save** to download a copy in the browser. On Windows, the first save of an imported Office file suggests a separate copy. On Android, the first save uses the system picker to create a copy. Use **Save As** to choose a new destination.
 4. Use **Recent files** to search and reopen local copies. Star files you want to keep in **Favorites**. The workspace stores up to 12 recent copies, each up to 10 MB, and prioritizes favorites.
 
 Switch themes from the toolbar. **Help & formats** lists supported extensions and lets you change the editor language.
@@ -54,6 +54,8 @@ npm --prefix apps/desktop run dist -- --win nsis --x64 --publish never
 
 The setup executable is written to `apps/desktop/release/`.
 
+See the [Android build guide](apps/android/README.md) to build the APK.
+
 `npm run smoke` checks the production build. Install Playwright and its Chromium browser to run the full browser checks, as shown in [CI](.github/workflows/ci.yml).
 
 ## Project structure
@@ -61,6 +63,7 @@ The setup executable is written to `apps/desktop/release/`.
 ```text
 ms-Offlix/
 ├── apps/
+│   ├── android/       Android app and system file picker
 │   ├── desktop/       Electron shell, Windows installer and desktop resources
 │   ├── playground/    Browser and desktop workspace UI
 │   └── mcp/           Upstream editor integration
