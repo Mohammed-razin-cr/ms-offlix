@@ -15,6 +15,7 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
 import android.widget.TextView;
 import androidx.webkit.WebViewAssetLoader;
 import androidx.webkit.WebViewCompat;
@@ -118,8 +119,12 @@ public final class WorkspaceActivity extends Activity {
                 }
             });
 
+        FrameLayout layout = new FrameLayout(this);
+        layout.setBackgroundColor(0xfff5f3eb);
+        layout.addView(webView, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
         if (Build.VERSION.SDK_INT >= 30) {
-            webView.setOnApplyWindowInsetsListener((view, insets) -> {
+            getWindow().setDecorFitsSystemWindows(false);
+            layout.setOnApplyWindowInsetsListener((view, insets) -> {
                 android.graphics.Insets bars = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
                 int bottom = Math.max(bars.bottom, insets.getInsets(WindowInsets.Type.ime()).bottom);
                 view.setPadding(bars.left, bars.top, bars.right, bottom);
@@ -129,7 +134,7 @@ public final class WorkspaceActivity extends Activity {
         getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
         getWindow().setStatusBarColor(0xfff5f3eb);
         getWindow().setNavigationBarColor(0xfff5f3eb);
-        setContentView(webView);
+        setContentView(layout);
         webView.loadUrl(ORIGIN + "/index.html");
     }
 
